@@ -3,3 +3,4 @@
 - Fix mic issues with WhatsApp & other audio related configs
 - Rebase SF offset && touchtimers
 - Added Miuicamera
+- Fixed DT2w
